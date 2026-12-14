@@ -217,6 +217,14 @@
   max-width: 100%;
 }
 
+/* VIDEO EMBEDS */
+.video-wrapper { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin: 1.5rem 0 0.6rem; }
+.video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+.video-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin-top: 1.5rem; }
+.video-grid-3 { grid-template-columns: repeat(3, 1fr); }
+.video-cap { font-size: 0.95rem; color: var(--cream); opacity: 0.85; text-align: center; }
+@media (max-width: 768px) { .video-grid, .video-grid-3 { grid-template-columns: 1fr; } }
+
 /* PROGRAM CARDS */
 .program-grid {
   display: grid;
@@ -644,6 +652,24 @@
       <div class="program-title">Mobility & Gait</div>
       <p class="program-desc">Accessible mobility work — no getting up and down off the floor unless you want to. Gait retraining to fight the "slipper shuffle" and keep your stride confident and controlled.</p>
     </div>
+  </div>
+</section>
+
+<!-- WATCH: LARRY FOLLOW-ALONGS -->
+<section class="section" id="watch">
+  <div class="section-label">Watch</div>
+  <h2 class="section-title">Follow Along <em>At Home</em></h2>
+  <p style="max-width:680px;line-height:1.7">These are real sessions from our in-home senior program, filmed with Larry, one of our senior clients. Press play and train along — or just watch first to see how a session runs.</p>
+  <div class="video-wrapper"><iframe loading="lazy" src="https://www.youtube.com/embed/x0qd5RwW3JE" title="Full Workout — Warm-up + Strength" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <p class="video-cap">Full Workout — Warm-up + Strength</p>
+  <div class="video-grid">
+    <div><div class="video-wrapper"><iframe loading="lazy" src="https://www.youtube.com/embed/D5Tq2kUlkm0" title="Warm-up — Full Follow-Along" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="video-cap">Warm-up — Full Follow-Along</p></div>
+    <div><div class="video-wrapper"><iframe loading="lazy" src="https://www.youtube.com/embed/6nb5PN7j5sU" title="Strength Block — Full Follow-Along" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="video-cap">Strength Block — Full Follow-Along</p></div>
+  </div>
+  <div class="video-grid video-grid-3">
+    <div><div class="video-wrapper"><iframe loading="lazy" src="https://www.youtube.com/embed/TKn5bq5UlzQ" title="Chair-Supported Mini Squats" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="video-cap">Chair-Supported Mini Squats</p></div>
+    <div><div class="video-wrapper"><iframe loading="lazy" src="https://www.youtube.com/embed/G936ElRhzf8" title="Assisted Squat with Suspension Handles" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="video-cap">Assisted Squat</p></div>
+    <div><div class="video-wrapper"><iframe loading="lazy" src="https://www.youtube.com/embed/_pVObFJ4ABA" title="Seated Band Pulldown" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="video-cap">Seated Band Pulldown</p></div>
   </div>
 </section>
 
