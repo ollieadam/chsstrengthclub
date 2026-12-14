@@ -218,6 +218,13 @@
   max-width: 100%;
 }
 
+/* VIDEO EMBEDS */
+.video-wrapper { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin: 1.5rem 0 0.6rem; }
+.video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+.video-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 1.5rem; }
+.video-cap { font-size: 0.95rem; color: var(--cream); opacity: 0.85; text-align: center; }
+@media (max-width: 768px) { .video-grid { grid-template-columns: 1fr; } }
+
 /* PROGRAM CARDS */
 .program-grid {
   display: grid;
@@ -658,6 +665,20 @@
 </section>
 
 <!-- WHO -->
+<!-- WATCH THE TRAINING -->
+<section class="section" id="watch">
+  <div class="section-label">See It In Action</div>
+  <h2 class="section-title">Watch the <em>Training</em></h2>
+  <p style="max-width:680px;line-height:1.7">Rotation, core strength, and carries — the work behind a stronger, pain-free swing.</p>
+  <div class="video-wrapper"><iframe loading="lazy" src="https://www.youtube.com/embed/pVJAC84pwDI" title="Kneeling Chop" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <p class="video-cap">Kneeling Chop</p>
+  <div class="video-grid">
+    <div><div class="video-wrapper"><iframe loading="lazy" src="https://www.youtube.com/embed/jUvoQ6PdOpY" title="Side Plank Press-Out" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="video-cap">Side Plank Press-Out</p></div>
+    <div><div class="video-wrapper"><iframe loading="lazy" src="https://www.youtube.com/embed/YkzULZl5iZM" title="Suitcase Carry" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="video-cap">Suitcase Carry</p></div>
+    <div><div class="video-wrapper"><iframe loading="lazy" src="https://www.youtube.com/embed/898Vh2gFaXc" title="Kneeling Lift" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="video-cap">Kneeling Lift</p></div>
+  </div>
+</section>
+
 <section class="section" id="who">
   <div class="section-label">Who It's For</div>
   <h2 class="section-title">Built for <em>Golfers</em></h2>

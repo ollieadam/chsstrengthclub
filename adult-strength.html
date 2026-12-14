@@ -217,6 +217,13 @@
   max-width: 100%;
 }
 
+/* VIDEO EMBEDS */
+.video-wrapper { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin: 1.5rem 0 0.6rem; }
+.video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+.video-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 1.5rem; }
+.video-cap { font-size: 0.95rem; color: var(--cream); opacity: 0.85; text-align: center; }
+@media (max-width: 768px) { .video-grid { grid-template-columns: 1fr; } }
+
 /* PROGRAM CARDS */
 .program-grid {
   display: grid;
@@ -647,6 +654,20 @@
 </section>
 
 <!-- WHY ADAM -->
+<!-- WATCH THE TRAINING -->
+<section class="section" id="watch">
+  <div class="section-label">See It In Action</div>
+  <h2 class="section-title">Watch the <em>Training</em></h2>
+  <p style="max-width:680px;line-height:1.7">Real sessions and real coaching — this is what adult training at Charleston Strength Club looks like.</p>
+  <div class="video-wrapper"><iframe loading="lazy" src="https://www.youtube.com/embed/nr-2yKTv5-8" title="Sled Push to Pull" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <p class="video-cap">Sled Push to Pull</p>
+  <div class="video-grid">
+    <div><div class="video-wrapper"><iframe loading="lazy" src="https://www.youtube.com/embed/G8NdWVJcJVs" title="Incline Chest-Supported Row" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="video-cap">Incline Chest-Supported Row</p></div>
+    <div><div class="video-wrapper"><iframe loading="lazy" src="https://www.youtube.com/embed/Cg3pWpEY8Bk" title="Split Squats" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="video-cap">Split Squats</p></div>
+    <div><div class="video-wrapper"><iframe loading="lazy" src="https://www.youtube.com/embed/bDhP0v5mlJo" title="Kneeling Bottoms-Up Press" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="video-cap">Kneeling Bottoms-Up Press</p></div>
+  </div>
+</section>
+
 <section class="section" id="background">
   <div class="section-label">Why Train With Adam</div>
   <h2 class="section-title">The Coach Behind <em>The Method</em></h2>
